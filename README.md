@@ -1,6 +1,6 @@
 # airowire-ai-internship
 **Name:** Chandrashekhar Umesh Mannur  
-**USN:** 2BL22CS051
+**USN:** 2BL22CS051  
 **GitHub Username:** Chandrashekhar051  
 **Department:** CSE  
 **Internship Start Date:** 03-02-2026
